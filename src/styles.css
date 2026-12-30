@@ -1,0 +1,31 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, Arial, sans-serif; background: #eef2f7; color: #0f172a; }
+.page { max-width: 1200px; margin: 0 auto; padding: 16px 20px 40px; }
+.topbar { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.search { padding: 8px 12px; border: 1px solid #cbd5e1; border-radius: 6px; min-width: 260px; }
+.title-row { display: flex; justify-content: space-between; align-items: center; }
+button { cursor: pointer; border: 1px solid #cbd5e1; background: #fff; border-radius: 6px; padding: 8px 14px; }
+button.primary { background: #1e3a8a; color: #fff; border-color: #1e3a8a; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 16px; }
+.widget, .add-card { background: #fff; border-radius: 10px; padding: 16px; min-height: 220px; }
+.widget header { display: flex; justify-content: space-between; align-items: start; }
+.widget h3 { margin: 0 0 12px; font-size: 15px; }
+.remove { border: none; background: none; font-size: 18px; line-height: 1; }
+.add-card { border: 2px dashed #cbd5e1; color: #475569; font-size: 15px; }
+.chart-row { display: flex; gap: 16px; align-items: center; }
+.donut { width: 130px; height: 130px; }
+.donut-total { font-size: 16px; font-weight: 700; }
+.donut-label { font-size: 9px; fill: #64748b; }
+.legend { list-style: none; margin: 8px 0 0; padding: 0; font-size: 13px; }
+.legend li { margin: 4px 0; }
+.dot { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; }
+.bar { display: flex; height: 18px; border-radius: 4px; overflow: hidden; }
+.empty { text-align: center; color: #64748b; padding-top: 36px; }
+.overlay { position: fixed; inset: 0; background: rgba(15,23,42,.45); display: flex; justify-content: flex-end; }
+.panel { background: #fff; width: min(440px, 100%); height: 100%; padding: 20px; overflow: auto; }
+.panel header { display: flex; justify-content: space-between; align-items: center; }
+.tabs { display: flex; gap: 8px; margin: 12px 0; }
+.tab.active { border-bottom: 3px solid #1e3a8a; font-weight: 700; }
+.checklist { list-style: none; padding: 0; }
+.checklist li { border: 1px solid #e2e8f0; border-radius: 6px; padding: 10px; margin: 8px 0; }
+.panel footer { display: flex; justify-content: flex-end; gap: 10px; margin-top: 20px; }
